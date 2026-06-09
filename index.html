@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PeePee – Legal</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI',
+                   'Noto Sans KR', 'Noto Sans TC', sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+      max-width: 480px;
+      width: 100%;
+      padding: 48px 40px;
+      text-align: center;
+    }
+
+    .emoji { font-size: 56px; line-height: 1; margin-bottom: 16px; }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #0ea5e9;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      font-size: 16px;
+      color: #64748b;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: #f1f5f9;
+      text-decoration: none;
+      color: #1e293b;
+      font-size: 16px;
+      font-weight: 500;
+      transition: background 0.15s, transform 0.1s;
+    }
+
+    .link-btn:hover {
+      background: #e2e8f0;
+      transform: translateY(-1px);
+    }
+
+    .link-btn .icon { font-size: 20px; }
+    .link-btn .arrow { color: #94a3b8; font-size: 18px; }
+
+    .footer {
+      margin-top: 36px;
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    .footer a { color: #94a3b8; text-decoration: none; }
+    .footer a:hover { color: #64748b; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="emoji">🚽</div>
+    <h1>PeePee</h1>
+    <p class="tagline">
+      Nearby restrooms &amp; pharmacies in Taiwan<br>
+      台灣附近的廁所與藥局<br>
+      대만 화장실 &amp; 약국 안내 앱
+    </p>
+
+    <nav class="links">
+      <a href="privacy.html" class="link-btn">
+        <span><span class="icon">🛡️</span>&nbsp; Privacy Policy · 개인정보처리방침 · 隱私政策</span>
+        <span class="arrow">›</span>
+      </a>
+      <a href="terms.html" class="link-btn">
+        <span><span class="icon">📄</span>&nbsp; Terms of Service · 이용약관 · 服務條款</span>
+        <span class="arrow">›</span>
+      </a>
+    </nav>
+
+    <p class="footer">
+      &copy; 2026 PeePee &nbsp;·&nbsp;
+      <a href="mailto:support@peepee.app">support@peepee.app</a>
+    </p>
+  </div>
+</body>
+</html>

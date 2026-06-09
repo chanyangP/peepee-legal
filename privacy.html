@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – PeePee</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI',
+                   'Noto Sans KR', 'Noto Sans TC', sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      padding: 40px 20px 80px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* ── Top nav ── */
+    .back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      color: #0ea5e9;
+      font-size: 15px;
+      font-weight: 500;
+      margin-bottom: 32px;
+    }
+    .back:hover { text-decoration: underline; }
+
+    /* ── Lang switcher ── */
+    .lang-nav {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      padding: 6px 16px;
+      border-radius: 20px;
+      border: 1.5px solid #cbd5e1;
+      background: #fff;
+      color: #475569;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s;
+    }
+
+    .lang-btn:hover,
+    .lang-btn.active {
+      border-color: #0ea5e9;
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+
+    /* ── Section blocks ── */
+    .lang-section { display: none; }
+    .lang-section.visible { display: block; }
+
+    /* ── Document styles ── */
+    .doc-header {
+      margin-bottom: 36px;
+    }
+
+    .doc-header .app-name {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .doc-header .emoji { font-size: 36px; }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.3;
+    }
+
+    .updated {
+      font-size: 13px;
+      color: #94a3b8;
+      margin-top: 6px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 36px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid #e2e8f0;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #334155;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      margin: 8px 0 12px 20px;
+    }
+
+    ul li {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #334155;
+      margin-bottom: 4px;
+    }
+
+    .highlight-box {
+      background: #f0fdf4;
+      border-left: 4px solid #22c55e;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      color: #166534;
+      font-weight: 500;
+    }
+
+    a { color: #0ea5e9; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .contact-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 16px;
+    }
+
+    .contact-box p { margin: 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <a href="index.html" class="back">← Back / 돌아가기 / 返回</a>
+
+    <!-- Lang switcher -->
+    <div class="lang-nav">
+      <a class="lang-btn active" href="#" data-lang="en">English</a>
+      <a class="lang-btn"        href="#" data-lang="ko">한국어</a>
+      <a class="lang-btn"        href="#" data-lang="zh">繁體中文</a>
+    </div>
+
+    <!-- ══════════════════════════════════════════════
+         ENGLISH
+    ══════════════════════════════════════════════ -->
+    <section class="lang-section visible" id="section-en">
+      <div class="doc-header">
+        <div class="app-name">
+          <span class="emoji">🚽</span>
+          <h1>PeePee – Privacy Policy</h1>
+        </div>
+        <p class="updated">Last updated: June 7, 2026</p>
+      </div>
+
+      <p>PeePee ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains what information we collect and how we use it.</p>
+
+      <h2>1. Information We Collect</h2>
+      <p><strong>Location (GPS)</strong></p>
+      <p>With your permission, PeePee accesses your device's GPS coordinates solely to display nearby restrooms and pharmacies on the map.</p>
+      <div class="highlight-box">
+        <p>✅ Your location data is used only on your device in real time and is never transmitted to or stored on our servers.</p>
+      </div>
+
+      <h2>2. Information We Do NOT Collect</h2>
+      <ul>
+        <li>Name, email address, or any personal identifiers</li>
+        <li>Account or login information (no accounts required)</li>
+        <li>Device identifiers (IDFA, GAID, etc.)</li>
+        <li>Usage analytics or tracking data</li>
+        <li>Crash reports containing personal information</li>
+      </ul>
+
+      <h2>3. User-Submitted Reports</h2>
+      <p>If you voluntarily submit a location report (new entry, correction, or deletion), we may store the reported content (category, address, hours, etc.) to improve data accuracy. No personal information is required or stored alongside the report.</p>
+
+      <h2>4. Third-Party Services</h2>
+      <ul>
+        <li><strong>Mapbox</strong> – Renders the map tiles. Mapbox may collect anonymous telemetry in accordance with their <a href="https://www.mapbox.com/legal/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</li>
+        <li><strong>OpenStreetMap</strong> – Provides geographic data under the Open Database License (ODbL 1.0). No personal data is shared.</li>
+      </ul>
+
+      <h2>5. Data Retention</h2>
+      <p>We do not retain any personal data. Location information is processed locally on your device and discarded immediately after use.</p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>PeePee does not knowingly collect personal information from children under 13. If you believe a child has provided personal data, please contact us so we can remove it.</p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. The "Last updated" date at the top will reflect any changes. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+      <h2>8. Contact</h2>
+      <div class="contact-box">
+        <p>📧 <a href="mailto:support@peepee.app">support@peepee.app</a></p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+         KOREAN
+    ══════════════════════════════════════════════ -->
+    <section class="lang-section" id="section-ko">
+      <div class="doc-header">
+        <div class="app-name">
+          <span class="emoji">🚽</span>
+          <h1>PeePee – 개인정보처리방침</h1>
+        </div>
+        <p class="updated">최종 업데이트: 2026년 6월 7일</p>
+      </div>
+
+      <p>PeePee(이하 "앱")는 이용자의 개인정보를 중요하게 생각합니다. 본 방침은 앱이 수집하는 정보와 그 사용 방법을 설명합니다.</p>
+
+      <h2>1. 수집하는 정보</h2>
+      <p><strong>위치 정보 (GPS)</strong></p>
+      <p>이용자의 허락을 받은 경우에 한해, 현재 위치 주변의 화장실 및 약국을 지도에 표시하기 위해 GPS 좌표에 접근합니다.</p>
+      <div class="highlight-box">
+        <p>✅ 위치 정보는 기기 내에서 실시간으로만 사용되며, 서버로 전송되거나 저장되지 않습니다.</p>
+      </div>
+
+      <h2>2. 수집하지 않는 정보</h2>
+      <ul>
+        <li>이름, 이메일 주소 등 개인 식별 정보</li>
+        <li>계정 또는 로그인 정보 (계정 불필요)</li>
+        <li>기기 식별자 (IDFA, GAID 등)</li>
+        <li>사용 통계 또는 추적 데이터</li>
+        <li>개인정보가 포함된 오류 보고</li>
+      </ul>
+
+      <h2>3. 사용자 제보</h2>
+      <p>이용자가 자발적으로 위치 정보를 제보(신규 등록, 수정, 삭제 요청)하는 경우, 데이터 정확도 향상을 위해 제보 내용(분류, 주소, 운영 시간 등)이 저장될 수 있습니다. 제보와 함께 개인정보는 요구되거나 저장되지 않습니다.</p>
+
+      <h2>4. 제3자 서비스</h2>
+      <ul>
+        <li><strong>Mapbox</strong> – 지도 렌더링에 사용됩니다. Mapbox는 자체 <a href="https://www.mapbox.com/legal/privacy" target="_blank" rel="noopener">개인정보처리방침</a>에 따라 익명 원격 측정 데이터를 수집할 수 있습니다.</li>
+        <li><strong>OpenStreetMap</strong> – ODbL 1.0 라이선스에 따른 지리 데이터를 제공합니다. 개인정보는 공유되지 않습니다.</li>
+      </ul>
+
+      <h2>5. 데이터 보유</h2>
+      <p>앱은 개인정보를 보유하지 않습니다. 위치 정보는 기기 내에서만 처리되며, 사용 후 즉시 파기됩니다.</p>
+
+      <h2>6. 아동 개인정보 보호</h2>
+      <p>본 앱은 만 13세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다. 아동이 개인정보를 제공했다고 판단되는 경우, 아래 이메일로 문의해 주시면 즉시 삭제 조치하겠습니다.</p>
+
+      <h2>7. 방침 변경</h2>
+      <p>본 방침은 필요에 따라 업데이트될 수 있습니다. 변경 시 상단의 "최종 업데이트" 날짜가 수정됩니다. 변경 후 앱을 계속 사용하면 변경된 방침에 동의한 것으로 간주됩니다.</p>
+
+      <h2>8. 문의</h2>
+      <div class="contact-box">
+        <p>📧 <a href="mailto:support@peepee.app">support@peepee.app</a></p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+         TRADITIONAL CHINESE
+    ══════════════════════════════════════════════ -->
+    <section class="lang-section" id="section-zh">
+      <div class="doc-header">
+        <div class="app-name">
+          <span class="emoji">🚽</span>
+          <h1>PeePee – 隱私政策</h1>
+        </div>
+        <p class="updated">最後更新：2026年6月7日</p>
+      </div>
+
+      <p>PeePee（以下簡稱「本應用程式」）重視您的隱私。本隱私政策說明本應用程式收集的資訊及其使用方式。</p>
+
+      <h2>1. 我們收集的資訊</h2>
+      <p><strong>位置資訊（GPS）</strong></p>
+      <p>在取得您的許可後，本應用程式僅為在地圖上顯示附近廁所與藥局，而存取您裝置的GPS座標。</p>
+      <div class="highlight-box">
+        <p>✅ 您的位置資訊僅在裝置本機即時使用，不會傳送至伺服器或儲存。</p>
+      </div>
+
+      <h2>2. 我們不收集的資訊</h2>
+      <ul>
+        <li>姓名、電子郵件地址或任何個人識別資訊</li>
+        <li>帳號或登入資訊（無需帳號）</li>
+        <li>裝置識別碼（IDFA、GAID 等）</li>
+        <li>使用統計或追蹤資料</li>
+        <li>包含個人資訊的當機報告</li>
+      </ul>
+
+      <h2>3. 使用者回報</h2>
+      <p>若您自願提交位置回報（新增、修改或刪除請求），我們可能儲存回報內容（類別、地址、營業時間等）以提升資料準確性。回報過程中不需要也不會儲存任何個人資訊。</p>
+
+      <h2>4. 第三方服務</h2>
+      <ul>
+        <li><strong>Mapbox</strong> – 用於地圖渲染。Mapbox 可能根據其<a href="https://www.mapbox.com/legal/privacy" target="_blank" rel="noopener">隱私政策</a>收集匿名遙測資料。</li>
+        <li><strong>OpenStreetMap</strong> – 依 ODbL 1.0 授權提供地理資料，不共享個人資訊。</li>
+      </ul>
+
+      <h2>5. 資料保留</h2>
+      <p>本應用程式不保留任何個人資料。位置資訊僅在裝置本機處理，使用後立即清除。</p>
+
+      <h2>6. 兒童隱私保護</h2>
+      <p>本應用程式不會刻意收集13歲以下兒童的個人資訊。若您認為兒童提供了個人資料，請聯絡我們以便立即刪除。</p>
+
+      <h2>7. 政策變更</h2>
+      <p>本隱私政策可能不定期更新，頁面頂端的「最後更新」日期將反映任何變更。變更後繼續使用本應用程式，即表示您接受更新後的政策。</p>
+
+      <h2>8. 聯絡方式</h2>
+      <div class="contact-box">
+        <p>📧 <a href="mailto:support@peepee.app">support@peepee.app</a></p>
+      </div>
+    </section>
+
+  </div><!-- /container -->
+
+  <script>
+    const buttons = document.querySelectorAll('.lang-btn');
+    const sections = document.querySelectorAll('.lang-section');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', e => {
+        e.preventDefault();
+        const lang = btn.dataset.lang;
+
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        sections.forEach(s => {
+          s.classList.toggle('visible', s.id === 'section-' + lang);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
